@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilder</title>
+    <style>
+        .minecraft {
+            height: 300px;
+            width: 400px;
+        }
+        .kendo {
+            height: 300px;
+            width: 400px;
+        }
+        .chor {
+            height: 300px;
+        }
+        .z {
+            color: black;
+            background-color: yellow;
+            border-radius: 5px;
+            border: 2px royalblue ;
+            text-decoration: none;
+            padding: 3px;
+        }
+        .p {
+            height: 300px;
+        }
+        .z:hover {
+            background-color: white;
+            color: red;
+            transition: color 1s, background-color 1s;
+            transition-timing-function: ease-in-out;   
+        }
+        @keyframes myAnimation {
+  0%   {left:0px; top:0px;}
+  25%  {left:200px; top:0px;}
+  50%  {left:200px; top:200px;}
+  75%  {left:0px; top:200px;}
+  100% {left:0px; top:0px;}
+}
+.link {
+     width: 1000px;
+  height: 1000px;
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+
+}
+
+
+
+    </style>
+</head>
+<body>
+    <img src="img.jpg" class="minecraft" alt="Das ist ein bild von Minecraft">
+    <img src="Kendo.jpeg" class="kendo" alt="Das ist ein bild von meinem kendo club">
+    <img class="p" src="Programiren.jpg" alt="das ist ein bild vom programmieren">
+    <img src="Chor.jpg" class="chor" alt="das ist ein bild von meinem chor">
+
+
+    <div class="link">
+
+        <a class="z" href="index.html">Zurück zur Startseite</a>
+    </div>
+    
+</body>
+</html>
